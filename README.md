@@ -1,16 +1,53 @@
-# React + Vite
+# Redux Auth Routing Project (Task 4)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+This project demonstrates **Redux Authentication with Protected Routing** in a React application. Users can login, access protected pages, and logout. Navigation dynamically changes based on authentication state.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features ✅
 
-## React Compiler
+- **Redux Store for Authentication**  
+  - Built using **Redux Toolkit** (`createSlice` + `configureStore`)  
+  - Handles `login()`, `logout()`, and `isAuthenticated` state  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Protected Routes**  
+  - `Dashboard` and `Profile` pages are protected  
+  - Unauthenticated users are redirected to `/login`  
 
-## Expanding the ESLint configuration
+- **Navigation**  
+  - Dynamic navbar items based on authentication state  
+  - Logout button triggers `dispatch(logout)` and redirects to public page  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **UI/UX**  
+  - Modern **gradient background**  
+  - **Glassmorphism cards**  
+  - Styled buttons with **animations**  
+  - Perfect alignment and readability  
+
+---
+
+## Pages
+
+| Page       | Type       | Access           |
+|-----------|-----------|-----------------|
+| Home      | Public    | ✅ Everyone     |
+| Login     | Public    | ✅ Everyone     |
+| Dashboard | Protected | ✅ Auth users   |
+| Profile   | Protected | ✅ Auth users   |
+
+---
+
+
+## Installation & Run
+
+```bash
+# Clone the repo
+git clone https://github.com/yourusername/your-repo.git
+cd your-repo
+
+# Install dependencies
+npm install
+
+# Run the app
+npm run dev
